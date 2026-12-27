@@ -18,11 +18,11 @@ pkg install git -y
 ```
 3. Clone this repo
 ```
-git clone https://github.com/barbexid/dor
+git clone https://github.com/OneMartDor/dor-xlbaru
 ```
 4. Open the folder
 ```
-cd dor
+cd dor-xlbaru
 ```
 5. Setup
 ```
